@@ -3,7 +3,7 @@
 Here you'll find everything you'll need in order to use this Library!
 
 #### API Tutorial
- - [Hook into PlayerBorderAPI]()
+ - [Hook into PlayerBorderAPI](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Hook-into-PlayerBorderAPI)
  - [Shade PlayerBorderAPI in your plugin]()
  - Creating a border
    - [Permanently]()
