@@ -1,5 +1,5 @@
 # API Usage
- - [Hook into PlayerBorderAPI]()
+ - [Hook into PlayerBorderAPI](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Hook-into-PlayerBorderAPI)
  - [Shade PlayerBorderAPI in your plugin]()
  - Creating a border
    - [Permanently]()
