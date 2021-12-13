@@ -1,5 +1,3 @@
-# Create a permanent border for a player
-
 Method:
 ```java
 PlayerBorderAPI.getInstance().setBorder(Player player, BorderColor borderColor, int borderSize, int borderX, int borderZ);
