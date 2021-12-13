@@ -1,4 +1,4 @@
-First, you will need to add the [PlayerBorderAPI.jar]() into your project Libraries:
+First, you will need to add the [PlayerBorderAPI.jar](https://github.com/ZandyDEV/PlayerBorderAPI/releases/tag/Stable) into your project Libraries:
 
 ![](https://imgur.com/i6bvJTb.png)
 ![](https://imgur.com/6AoI3Jm.png)
