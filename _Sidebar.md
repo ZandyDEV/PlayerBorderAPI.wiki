@@ -4,4 +4,5 @@
  - Creating a border
    - [Permanently](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Create-a-permanent-border)
    - [Temporary](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Create-a-temporary-border)
- - [Removing a border]()
+ - [Removing a border](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Remove-a-border)
+ - [Check if a player has a border]()
