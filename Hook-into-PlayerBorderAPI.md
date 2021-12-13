@@ -1,5 +1,3 @@
-# Hooking into PlayerBorderAPI
-
 First, you will need to add the [PlayerBorderAPI.jar]() into your project Libraries:
 ![](https://imgur.com/i6bvJTb.png)
 ![](https://imgur.com/6AoI3Jm.png)
