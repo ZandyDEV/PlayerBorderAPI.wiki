@@ -1,4 +1,3 @@
-# Shading PlayerBorderAPI in your plugin
 First, you will need to add the [PlayerBorderAPI.jar]() into your project Libraries:
 
 ![](https://imgur.com/i6bvJTb.png)
