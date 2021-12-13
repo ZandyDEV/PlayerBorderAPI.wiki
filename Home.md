@@ -8,4 +8,5 @@ Here you'll find everything you'll need in order to use this Library!
  - Creating a border
    - [Permanently](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Create-a-permanent-border)
    - [Temporary](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Create-a-temporary-border)
- - [Removing a border]()
+ - [Removing a border](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Remove-a-border)
+ - [Check if player has a border]()
