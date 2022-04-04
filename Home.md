@@ -14,6 +14,7 @@ Here you'll find everything you'll need in order to use this Library!
  - 1.16.5 **(v1_16_R3)**
  - 1.17.1 **(v1_17_R1)**
  - 1.18.1 **(v1_18_R1)**
+ - 1.18.2 **(v1_18_R2)**
 
 #### API Tutorial
  - [Hook into PlayerBorderAPI](https://github.com/ZandyDEV/PlayerBorderAPI/wiki/Hook-into-PlayerBorderAPI)
